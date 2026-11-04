@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply m-0 overflow-x-hidden bg-paper font-sans leading-relaxed text-ink;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display leading-[1.05];
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+}
