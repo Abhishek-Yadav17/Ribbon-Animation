@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { Link } from "react-router-dom";
 import Hero from "../components/Hero.jsx";
 import FrameSequence from "../components/FrameSequence.jsx";
+import WebGLSection from "../components/WebGLSection.jsx";
 import useReveal from "../hooks/useReveal.js";
 
 const features = [
@@ -48,7 +49,9 @@ export default function Home() {
         </div>
       </section>
 
-      <FrameSequence />
+      <WebGLSection />
+
+      {/* <FrameSequence /> */}
 
       <section className="py-[clamp(60px,9vw,110px)]">
         <div className="mx-auto grid w-[min(1120px,92%)] grid-cols-[1.2fr_1fr] items-center gap-12 max-[860px]:grid-cols-1">
